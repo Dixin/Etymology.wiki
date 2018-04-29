@@ -58,6 +58,7 @@ All the above browsers should be tested because
     1. [x] when the search is done, the page should scroll down to error message or search result automatically with smooth animation. The hash in URI should be updated to the searched Chinese character, like `\#车` or '\#%E8%BD%A6'.
     1. [x] Change the hash in URI to Chinese character, like `\#人` or `\#%E4%BA%BA`, and press enter, the specified Chinese character should be searched.
 1. ## Verify the search result. 
+    Use test characters in https://github.com/Dixin/Etymology/issues/83
     1. [x] The etymology result should be correct.
     1. [x] The Unicode hyperlinks should work correctly.
     1. [x] The oracle, bronze, seal, liushutong characters should be displayed correctly with picture and id label.
