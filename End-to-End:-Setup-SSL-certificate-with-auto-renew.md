@@ -66,7 +66,7 @@ public class Startup
     {
         if (this.environment.IsProduction())
         {
-            **<u>services.AddHttpsRedirection(options => options.HttpsPort = 443);</u>**
+            services.AddHttpsRedirection(options => options.HttpsPort = 443);
         }
 
         // Other configuration.
